@@ -1,1 +1,4 @@
-{}
+{
+ "sig": "r0i3KobIk3BKw3oHnuYc+MUxkL5K7OyEXq+IKYcHXzRa9STnlwCu6tPOq2HI13CCL4fvC/JKYiKNT7G6FwYqDg==",
+ "body": "{\n \"schema\": 1,\n \"runtime\": \"22.3.27\",\n \"latest\": \"1.1.40\",\n \"releases\": {\n  \"1.1.40\": {\n   \"date\": \"2026-12-16\",\n   \"notes_ar\": [\n    \"إصلاحات الشاشات الصغيرة: عمود اسم الصنف في البيع والمشتريات بقى ليه حد أدنى\",\n    \"عنوان الصفحة بقى في سطر واحد على الشاشات الضيقة، وأزرار الشريط العلوي أيقونات بس\",\n    \"«+ قسم جديد» بقى آخر قائمة القسم، والنوافذ بتتظبط جوه الشاشة\",\n    \"النافذة بقت بتتحسب على مساحة العمل، فالشريط العلوي ما يتقطعش\"\n   ],\n   \"code\": {\n    \"url\": \"https://github.com/Hamoo12300/alwateen-updates/releases/download/v1.1.40/Alwateen-1.1.40-code.zip\",\n    \"size\": 1196988,\n    \"sha256\": \"ea4cdb9af30bf7ece8632dab1e329df961a10b8a387bf168cc9a86cb08611c99\"\n   }\n  }\n }\n}"
+}
